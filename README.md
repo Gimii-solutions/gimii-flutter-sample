@@ -129,7 +129,7 @@ environments does not migrate local consent/charity preferences.
    should bypass the initial pop-in.
 4. Complete charity selection and any follow-up CMP step. Verify the thank-you
    flow and persisted `gimii`, `gimii-asso`, and `gimii-cr` targeting values.
-5. Exercise reminder minimization, scrolling, tapping, privacy preferences, and
+5. Exercise reminder dismissal, scrolling, tapping, privacy preferences, and
    dismissal. Check Android Back behavior with the selected plugin.
 6. Check native debug logs for states that produce no event, such as capping.
    `lastError` support and event delivery depend on the selected version; the
